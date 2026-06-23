@@ -1,0 +1,4 @@
+pyspark==3.5.8
+kafka-python==2.2.15
+python-dotenv==1.1.0
+python-snappy
